@@ -1,10 +1,20 @@
-🧠 AI-Native News Platform
+# AI-Native News Experience
 
 An AI-powered personalized news experience that transforms how users consume business news — moving beyond static articles into dynamic, user-centric insights.
 
 🚀 Overview
 
 Traditional news platforms deliver the same content to everyone. This project introduces an AI-native news system that adapts content based on user preferences, summarizes articles intelligently, and generates multimedia outputs like audio and video.
+
+## Setup
+
+git clone https://github.com/Sayanprogramming/ai-news-platform.git
+cd ai-news-platform
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r requirements.txt
 
 ✨ Features
 
